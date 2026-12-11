@@ -1,0 +1,9 @@
+{
+  "name": "avinash-rajput-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static 3D portfolio: Three.js noodle-bar kiosk with a readable 2D fallback.",
+  "scripts": { "build": "./build.sh", "serve": "python3 -m http.server 8000" },
+  "dependencies": { "three": "^0.187.0" },
+  "devDependencies": { "esbuild": "^0.24.0" }
+}

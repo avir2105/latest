@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Avinash Rajput — AI Engineer · 3D Portfolio</title>
+<meta name="claude:search" content="Interactive 3D portfolio of an AI engineer, shown as a small neon noodle-bar kiosk on a dark stage. Click the projects sign, menu board, mailbox or credits plaque to open projects with video clips, an about page, contact links and credits. A conventional menu and a readable 2D view are always available. Similar to a creative-developer 3D portfolio.">
+<meta name="description" content="Portfolio of Avinash Rajput, AI Engineer: agentic LLM systems, RAG, multimodal workflows and vLLM deployments. Explore a small 3D noodle-bar kiosk where each object opens a part of the portfolio.">
+<meta name="theme-color" content="#07060d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Avinash Rajput — AI Engineer">
+<meta property="og:description" content="Agentic LLM systems, RAG pipelines and production GPU deployments. Walk up to the noodle bar to see the work.">
+<meta property="og:image" content="media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Avinash Rajput — AI Engineer">
+<meta name="twitter:description" content="Agentic LLM systems, RAG pipelines and production GPU deployments.">
+<meta name="twitter:image" content="media/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2307060d'/%3E%3Cpath d='M8 22V10h5a4 4 0 010 8H8m9 4l4-12 4 12' fill='none' stroke='%2319e6ff' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-mode="loading">
+<a class="skip" href="#sheet-or-main" id="skip">Skip to content</a>
+
+<header class="top">
+  <div class="brand"><strong id="brand-name">Avinash Rajput</strong><span id="brand-role">AI Engineer</span></div>
+  <nav aria-label="Portfolio sections" class="menu">
+    <button type="button" data-dest="work">Projects</button>
+    <button type="button" data-dest="about">About</button>
+    <button type="button" data-dest="contact">Contact</button>
+    <button type="button" data-dest="credits">Credits</button>
+    <button type="button" id="mode-btn" class="alt" hidden>View 2D portfolio</button>
+  </nav>
+</header>
+
+<main id="sheet-or-main">
+  <div id="stage" hidden>
+    <canvas id="gl" aria-label="Interactive 3D noodle-bar kiosk. The same content is available from the menu above." role="img"></canvas>
+    <div id="hotspots"></div>
+    <p class="hint" aria-hidden="true">Drag to look around · tap a glowing object to open it</p>
+  </div>
+  <div id="tip" role="presentation"></div>
+
+  <div id="loader" role="status">
+    <div class="loader-box">
+      <h1 class="sr-first">Avinash Rajput — AI Engineer</h1>
+      <p id="loader-status">Starting…</p>
+      <div class="bar" role="progressbar" aria-label="Loading 3D scene" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="loader-bar"></i></div>
+      <button type="button" id="loader-skip" class="btn primary">View portfolio</button>
+      <noscript><p>JavaScript is required for the interactive portfolio. <a href="https://github.com/avir2105">GitHub</a> · <a href="mailto:avinashr2105@gmail.com">Email</a> · <a href="assets/Avinash_Rajput_Resume.pdf">Resume (PDF)</a></p></noscript>
+    </div>
+  </div>
+
+  <div id="flat" hidden></div>
+</main>
+
+<dialog id="sheet" aria-labelledby="sheet-title">
+  <div class="sheet-inner" tabindex="-1">
+    <div class="sheet-head">
+      <button type="button" id="sheet-back" class="btn" hidden>← All projects</button>
+      <h2 id="sheet-title"></h2>
+      <button type="button" id="sheet-close" class="btn" aria-label="Close">Close ✕</button>
+    </div>
+    <div id="sheet-body"></div>
+  </div>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
